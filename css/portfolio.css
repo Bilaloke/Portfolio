@@ -506,3 +506,23 @@ a {
     width: 90%;
   }
 }
+
+/* Phone spacing */
+@media (max-width: 720px) {
+  .status {
+    gap: 10px;
+  }
+
+  .stats {
+    height: auto;
+    min-height: 150px;
+  }
+}
+
+@media (max-width: 400px) {
+  .skillsbut,
+  .mywork,
+  .projectover {
+    margin-left: 8px;
+  }
+}
