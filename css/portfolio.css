@@ -349,9 +349,9 @@ a {
    .about-img {
   width: 200px;
   border-radius: 10px;
-  margin-right: 20px;
+  margin: 40px 20px;
   height:300px;
-  padding: 40px 20px;
+  
 }
   .all {
     flex-direction: column;
