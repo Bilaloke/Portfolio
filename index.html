@@ -1,134 +1,230 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My portfolio</title>
-  <link  href="css/portfolio.css" rel="stylesheet" />
+  <title>Bilal Oke | Portfolio</title>
+  <meta name="description" content="Bilal Oke, an emerging tech and data professional working across web development, apps and UI/UX design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="css/portfolio.css" rel="stylesheet" />
 </head>
 <body>
-    <div class="whole">
-      <div class="tippytop">
-        <div class="aboutbut" onclick= "location.href='#about'">About</div>
-        <div class="skillsbut" onclick= "location.href='#skills'">Skills</div>
-        <div class="mywork" onclick= "location.href='#mywork'">My work</div>
-        <div class="projectover" onclick = "location.href='#proj'">Project overview</div>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top"><span class="brand-mark">BO</span>Bilal Oke</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#mywork">My work</a>
+        <a href="#proj">Overview</a>
       </div>
-  <header class="top">
-    
-    <div class="top-content">
-      <img class="top-img" src="image/profile.jpeg"  />
-      <h1 class="name">Bilal Oke</h1>
-      <h2>Emerging Tech and Data Professional</h2>
-      <p>My entry into web and app development was driven by the understanding that technology solves real-world problems,
-        and developers lead that charge. That insight shaped my commitment to the field. I have since dedicated myself to
-        continuous skill development, hands-on project work, and developing my technical capabilities. For me, development
-        is not merely a profession but a commitment to creating solutions that deliver lasting value.
-        I am now building on that foundation with a growing interest in data analytics, using data to understand problems
-        more clearly and support better decisions.</p><br>
-      <Strong>My CV: </Strong><a href="documents/MyCV.pdf" target="_blank">📄 View my CV</a>
+      <a class="btn btn-solid nav-cta" href="#contact">Let's Talk</a>
+      <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#mywork">My work</a>
+      <a href="#proj">Overview</a>
+      <a href="#contact">Let's Talk</a>
     </div>
   </header>
 
-  <section id="about" class="about">
-    <img class="about-img" src="image/profile.jpeg"/>
-    <div class="about-body">
-      <h2>ABOUT ME</h2>
-      <p>I am Bilal Oke, a software development student at Aptech Institute of Technology, where I am pursuing the
-        Advanced Diploma in Software Engineering, and an aspiring Business Computing and Data Analytics student at Middlesex University. I have developed hands-on experience across UI/UX design with Figma,
-        web development, the C programming language, databases and more.</p>
-      <ul>
-        <li><strong>Name:</strong> Bilal Oke</li>
-        <li><strong>Phone:</strong> <a href="tel:+2349073433669">📞Contact</a></li>
-        <li><strong>Email:</strong> <a href="mailto:oke.student123@gmail.com">📩Email</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bilal-oke-134a043a0/">🔗LinkedIn</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="skills" class="skills">
-    <h2>SKILL AREA</h2>
-    <p>Great development goes beyond writing code. I bring strong communication skills to every team I work with.
-      I listen actively to my colleagues, take their feedback seriously, and turn it into meaningful improvements.
-      I hold myself to a high standard of honesty and transparency because the best work is built on trust.<br><br>
-    The following outlines my current technical skill set, with each competency rated on a scale from 0 to 100%.
-      These ratings are based on academic assessments by my lecturers, feedback from clients, and AI-based analysis,
-      collectively reflecting my practical experience and proficiency with each technology.</p>
-    <div class="skill-bars">
-      <div class="skill"><span>Figma</span><div class="bar"><div style="width: 90%;"></div></div></div>
-      <div class="skill"><span>HTML</span><div class="bar"><div style="width: 95%;"></div></div></div>
-      <div class="skill"><span>CSS</span><div class="bar"><div style="width: 95%;"></div></div></div>
-      <div class="skill"><span>JavaScript</span><div class="bar"><div style="width: 80%;"></div></div></div>
-      <div class="skill"><span>React</span><div class="bar"><div style="width: 60%;"></div></div></div>
-      <div class="skill"><span>C programming language</span><div class="bar"><div style="width: 70%;"></div></div></div>
-      <div class="skill"><span>Python</span><div class="bar"><div style="width: 40%;"></div></div></div>
-      <div class="skill"><span>C#</span><div class="bar"><div style="width: 75%;"></div></div></div>
-      <div class="skill"><span>Java</span><div class="bar"><div style="width: 80%;"></div></div></div>
-      <div class="skill"><span>Spring Boot</span><div class="bar"><div style="width: 60%;"></div></div></div>
-      <div class="skill"><span>Ms SQL</span><div class="bar"><div style="width: 70%;"></div></div></div>
-      <div class="skill"><span>Linux</span><div class="bar"><div style="width: 40%;"></div></div></div>
-      <div class="skill"><span>MongoDB</span><div class="bar"><div style="width: 70%;"></div></div></div>
-      <div class="skill"><span>Blender</span><div class="bar"><div style="width: 30%;"></div></div></div>
-      <div class="skill"><span>Photoshop</span><div class="bar"><div style="width: 30%;"></div></div></div>
-      <div class="skill"><span>Illustrator</span><div class="bar"><div style="width: 30%;"></div></div></div>
-    </div>
-  </section>
-
-
-  <section id="mywork" class="myfigma">
-    <div class="cont">
-  <h2>MY WEB DEV WORK</h2>
-  <div class="webdev-grid">
-    <div class="webdev-card">
-      <img src="image/Detorlar.png" alt="Login/Sign-up page preview"/>
-      <a href="https://www.detorlarbeddings.com" target="_blank">A client's E-commerce site</a>
-    </div>
-    <div class="webdev-card">
-      <img src="image/taxwise-preview.png" alt="TaxWise page preview"/>
-      <a href="Jobsearch.html" target="_blank">My job searcher/taxcalc page</a>
-    </div>
-    
-  </div>
-</div>
-    <!-- App screen recordings: put the files in the videos folder as app1.mp4 and app2.mp4 -->
-    <div class="app-demos">
-      <h2>MY APP DEMOS</h2>
-      <div class="app-grid">
-        <div class="app-card">
-          <video src="videos/ThriftyHR-full-preview-night-sky.mp4" poster="image/thriftyhr-poster.jpg" controls playsinline preload="metadata" aria-label="Thrifty HR screen recording" onerror="this.parentElement.classList.add('no-video')"></video>
-          <h3>Thrifty HR</h3>
-          <p>Thrifty HR is an affordable but very reliable Employee Management System. It has separate views for admins and employees. Admins can manage staff, track attendance, approve leave and handle payroll, while employees can check in and out, request leave and see their payment history. It also includes team messaging, meeting schedules, notifications and a built-in assistant that answers questions about your own work data.</p>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-tiles" aria-hidden="true"></div>
+      <img class="hero-portrait" src="image/hero-portrait.webp" width="1028" height="1155" alt="Portrait of Bilal Oke" />
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-copy">
+        <h1>Creating <strong>solutions</strong> that deliver <strong>lasting value</strong></h1>
+        <p>Emerging Tech and Data Professional working across web and app development, UI/UX design and data analytics.</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="#contact">Let's Talk</a>
+          <a class="btn btn-line" href="documents/MyCV.pdf" target="_blank" rel="noopener">View my CV
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M4 16v2.5A1.5 1.5 0 0 0 5.500 20h13a1.500 1.500 0 0 0 1.500-1.500V16"/></svg>
+          </a>
         </div>
-        <div class="app-card">
-          <video src="videos/HarvestHub_demo.mp4" poster="image/harvesthub-poster.jpg" controls playsinline preload="metadata" aria-label="HarvestHub screen recording" onerror="this.parentElement.classList.add('no-video')"></video>
-          <h3>HarvestHub</h3>
-          <p>HarvestHub is a mobile farm marketplace that connects customers directly with local farmers. Customers can browse fresh produce, choose a pickup day and time, track their orders and leave reviews, then pay the farmer at pickup. Farmers can manage their products and orders and see their sales reports and best sellers. Admins approve new farmers before they can sell and view reports for the whole platform. Farmer and admin accounts are also protected with a login code sent by email.</p>
-        </div>
+      </div>
+    </section>
+
+    <div class="stack" aria-hidden="true">
+      <div class="stack-track">
+        <div class="stack-set"><span class="w6">Figma</span><span class="w3">React</span><span class="w6">JavaScript</span><span class="w3">Spring Boot</span><span class="w6">Java</span><span class="w3">MongoDB</span><span class="w6">C#</span><span class="w3">MS SQL</span><span class="w6">Python</span></div>
+        <div class="stack-set"><span class="w6">Figma</span><span class="w3">React</span><span class="w6">JavaScript</span><span class="w3">Spring Boot</span><span class="w6">Java</span><span class="w3">MongoDB</span><span class="w6">C#</span><span class="w3">MS SQL</span><span class="w6">Python</span></div>
       </div>
     </div>
 
-    <h2>MY FIGMA WORK</h2>
-    <div class="all">
-  <div class="figma-card">
-    <img src="image/proj1.png" alt="Figma project 1"/>
-  </div>
-  <div class="figma-card">
-    <img src="image/proj2.png" alt="Figma project 2"/>
-  </div>
-  <div class="figma-card">
-    <img src="image/proj5.png" alt="Figma project 3"/>
-  </div>
-</div>
-      <a class="figma-link" href="figmawork.html" target="_blank">View some Figma projects →</a>
-      
-  </section>
+    <section class="section wrap">
+      <p class="eyebrow">Why work with me</p>
+      <h2>Great development goes<br /> beyond writing code</h2>
+      <div class="bento">
+        <article class="card card-code">
+          <div class="art" aria-hidden="true">
+            <div class="code-tile">&lt;/&gt;</div>
+            <div class="code-beam"></div>
+            <div class="chips"><i>Fg</i><i>Re</i><i>Js</i><i>Jv</i><i>C#</i><i>Py</i><i>Sq</i><i>Mg</i></div>
+          </div>
+          <h3>Hands-on development</h3>
+          <p>Continuous skill development and real project work, from Figma designs to websites, apps and databases.</p>
+        </article>
+        <article class="card card-wave">
+          <svg class="art" viewBox="0 0 400 100" aria-hidden="true">
+            <defs><linearGradient id="wave" x1="0" x2="1"><stop offset="0" stop-color="#f0453c" stop-opacity="0"/><stop offset=".25" stop-color="#f0453c"/><stop offset=".6" stop-color="#ff7a45"/><stop offset="1" stop-color="#f0453c" stop-opacity="0"/></linearGradient></defs>
+            <g fill="none" stroke="url(#wave)" stroke-width="2">
+              <path d="M0 80C40 20 70 25 110 50S180 75 215 50 265 30 290 48 330 70 350 40 385 40 400 60"/>
+              <path d="M0 45C40 75 80 75 120 60S190 25 225 45 260 65 290 48 320 15 345 30 380 75 400 55" opacity=".6"/>
+            </g>
+            <path d="M290 5V95" stroke="#fff" stroke-opacity=".25"/><circle cx="290" cy="48" r="5" fill="#ff4a40"/>
+          </svg>
+          <h3>Data-informed decisions</h3>
+          <p>A growing interest in data analytics, using data to understand problems more clearly and support better decisions.</p>
+        </article>
+        <article class="card card-beam">
+          <div class="art" aria-hidden="true"><div class="beam-node"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></div></div>
+          <h3>Honesty and transparency</h3>
+          <p>I hold myself to a high standard, because the best work is built on trust.</p>
+        </article>
+        <article class="card card-globe">
+          <h3>Strong communication</h3>
+          <p>I listen actively to my colleagues, take their feedback seriously, and turn it into meaningful improvements.</p>
+          <div class="globe" aria-hidden="true"><img src="image/globe.svg" alt="" /></div>
+        </article>
+      </div>
+    </section>
 
-  <section id="proj" class="status">
-    <div class="stats"><h3>15+</h3><p>Projects Completed</p></div>
-    <div class="stats"><h3>5+</h3><p>Happy Clients</p></div>
-    <div class="stats"><h3>60</h3><p>Cups of Coffee Drank</p></div>
-  </section>
-</div>
+    <section id="about" class="section wrap">
+      <div class="center">
+        <p class="eyebrow">About me</p>
+        <h2>The person<br /> behind the work</h2>
+      </div>
+      <div class="about">
+        <div class="about-photo">
+          <img src="image/hero-portrait.webp" width="1028" height="1155" loading="lazy" alt="Bilal Oke" />
+        </div>
+        <div class="about-body">
+          <p class="lead">I am Bilal Oke, a software development student at Aptech Institute of Technology, where I am pursuing the
+            Advanced Diploma in Software Engineering, and an aspiring Business Computing and Data Analytics student at Middlesex University.</p>
+          <p>I have developed hands-on experience across UI/UX design with Figma, web development, the C programming language, databases and more.</p>
+          <p>My entry into web and app development was driven by the understanding that technology solves real-world problems,
+            and developers lead that charge. That insight shaped my commitment to the field. I have since dedicated myself to
+            continuous skill development, hands-on project work, and developing my technical capabilities. For me, development
+            is not merely a profession but a commitment to creating solutions that deliver lasting value.</p>
+          <p>I am now building on that foundation with a growing interest in data analytics, using data to understand problems
+            more clearly and support better decisions.</p>
+        </div>
+      </div>
+    </section>
 
+    <section id="skills" class="section wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Skill area</p>
+          <h2>What I work with</h2>
+        </div>
+        <p>My current technical skill set, with each competency rated on a scale from 0 to 100%. These ratings are based on
+          academic assessments by my lecturers, feedback from clients, and AI-based analysis, collectively reflecting my
+          practical experience and proficiency with each technology.</p>
+      </div>
+      <ul class="skill-bars">
+        <li class="skill"><span>Figma</span><em>90%</em><div class="bar"><div style="width: 90%;"></div></div></li>
+        <li class="skill"><span>HTML</span><em>95%</em><div class="bar"><div style="width: 95%;"></div></div></li>
+        <li class="skill"><span>CSS</span><em>95%</em><div class="bar"><div style="width: 95%;"></div></div></li>
+        <li class="skill"><span>JavaScript</span><em>80%</em><div class="bar"><div style="width: 80%;"></div></div></li>
+        <li class="skill"><span>React</span><em>60%</em><div class="bar"><div style="width: 60%;"></div></div></li>
+        <li class="skill"><span>C programming language</span><em>70%</em><div class="bar"><div style="width: 70%;"></div></div></li>
+        <li class="skill"><span>Python</span><em>40%</em><div class="bar"><div style="width: 40%;"></div></div></li>
+        <li class="skill"><span>C#</span><em>75%</em><div class="bar"><div style="width: 75%;"></div></div></li>
+        <li class="skill"><span>Java</span><em>80%</em><div class="bar"><div style="width: 80%;"></div></div></li>
+        <li class="skill"><span>Spring Boot</span><em>60%</em><div class="bar"><div style="width: 60%;"></div></div></li>
+        <li class="skill"><span>MS SQL</span><em>70%</em><div class="bar"><div style="width: 70%;"></div></div></li>
+        <li class="skill"><span>Linux</span><em>40%</em><div class="bar"><div style="width: 40%;"></div></div></li>
+        <li class="skill"><span>MongoDB</span><em>70%</em><div class="bar"><div style="width: 70%;"></div></div></li>
+        <li class="skill"><span>Blender</span><em>30%</em><div class="bar"><div style="width: 30%;"></div></div></li>
+        <li class="skill"><span>Photoshop</span><em>30%</em><div class="bar"><div style="width: 30%;"></div></div></li>
+        <li class="skill"><span>Illustrator</span><em>30%</em><div class="bar"><div style="width: 30%;"></div></div></li>
+      </ul>
+    </section>
+
+    <section id="demos" class="section wrap">
+      <div class="center">
+        <p class="eyebrow">My app demos</p>
+        <h2>See the apps<br /> in action</h2>
+      </div>
+      <article class="demo">
+        <div class="player">
+          <video src="videos/ThriftyHR-full-preview-night-sky.mp4" poster="image/thriftyhr-poster.jpg" controls playsinline preload="metadata" aria-label="Thrifty HR screen recording"></video>
+        </div>
+        <div class="demo-copy">
+          <h3>Thrifty HR</h3>
+          <p>Thrifty HR is an affordable but very reliable Employee Management System. It has separate views for admins and employees. Admins can manage staff, track attendance, approve leave and handle payroll, while employees can check in and out, request leave and see their payment history. It also includes team messaging, meeting schedules, notifications and a built-in assistant that answers questions about your own work data.</p>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="player">
+          <video src="videos/HarvestHub_demo.mp4" poster="image/harvesthub-poster.jpg" controls playsinline preload="metadata" aria-label="HarvestHub screen recording"></video>
+        </div>
+        <div class="demo-copy">
+          <h3>HarvestHub</h3>
+          <p>HarvestHub is a mobile farm marketplace that connects customers directly with local farmers. Customers can browse fresh produce, choose a pickup day and time, track their orders and leave reviews, then pay the farmer at pickup. Farmers can manage their products and orders and see their sales reports and best sellers. Admins approve new farmers before they can sell and view reports for the whole platform. Farmer and admin accounts are also protected with a login code sent by email.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="mywork" class="section">
+      <div class="wrap work-head">
+        <div>
+          <p class="eyebrow">My work</p>
+          <h2>Web development<br /> &amp; Figma projects</h2>
+        </div>
+        <div class="arrows">
+          <button type="button" data-dir="-1" aria-label="Previous projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+          <button type="button" data-dir="1" aria-label="Next projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" tabindex="0" role="region" aria-label="Projects">
+        <a class="work" href="https://www.detorlarbeddings.com" target="_blank" rel="noopener">
+          <img src="image/Detorlar.png" loading="lazy" alt="Detorlar Beddings home page" /><span><b>A client's e-commerce site</b>Web development</span></a>
+        <a class="work" href="Jobsearch.html" target="_blank">
+          <img style="object-position: top" src="image/taxwise-preview.png" loading="lazy" alt="TaxWise home page" /><span><b>Job searcher and tax calculator</b>Web development</span></a>
+        <a class="work" href="figmawork.html" target="_blank">
+          <img src="image/proj1.png" loading="lazy" alt="Create an account screen design" /><span><b>Sign-up page</b>Figma</span></a>
+        <a class="work" href="figmawork.html" target="_blank">
+          <img src="image/proj2.png" loading="lazy" alt="Leafboard mobile onboarding screens" /><span><b>Leafboard onboarding</b>Figma</span></a>
+        <a class="work" href="figmawork.html" target="_blank">
+          <img src="image/proj5.png" loading="lazy" alt="Food delivery app screens" /><span><b>Food delivery app</b>Figma</span></a>
+      </div>
+      <div class="wrap work-more"><a class="btn btn-line" href="figmawork.html" target="_blank">View some Figma projects</a></div>
+    </section>
+
+    <section id="proj" class="section wrap">
+      <h2 class="sr-only">Project overview</h2>
+      <dl class="stats">
+        <div><dt>Projects Completed</dt><dd>15+</dd></div>
+        <div><dt>Happy Clients</dt><dd>5+</dd></div>
+        <div><dt>Cups of Coffee Drank</dt><dd>60</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="wrap">
+      <div class="contact">
+        <h2>Have a project<br /> <strong>in mind?</strong></h2>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="mailto:oke.student123@gmail.com">Email me</a>
+          <a class="btn btn-line" href="tel:+2349073433669">Call me</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/bilal-oke-134a043a0/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><span>Bilal Oke</span><a href="#top">Back to top</a></footer>
+
+  <script src="Js/navbar.js"></script>
+  <script src="Js/portfolio.js"></script>
 </body>
 </html>
